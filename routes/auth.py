@@ -113,8 +113,8 @@ def link_telegram(
 # ── WeChat Login ──────────────────────────────────────
 
 # WeChat Mini Program AppID and Secret (set in environment)
-WECHAT_APPID = os.getenv("WECHAT_APPID", "")
-WECHAT_SECRET = os.getenv("WECHAT_SECRET", "")
+WECHAT_APPID = os.getenv("WECHAT_APPID", "wxcf6d2076ff1f2ad6")
+WECHAT_SECRET = os.getenv("WECHAT_SECRET", "8fae6cb25069d7f7161ee0d4a39a6cad")
 
 
 @router.post("/wechat-login")
